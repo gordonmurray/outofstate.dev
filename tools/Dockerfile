@@ -2,7 +2,7 @@
 # Dependabot (docker ecosystem, directory /tools) updates the FROM lines.
 # The Makefile builds the "tools" stage as the local image oos-tools:local.
 
-FROM golangci/golangci-lint:v2.15.0 AS golangci-lint
+FROM golangci/golangci-lint:v2.16.0 AS golangci-lint
 FROM goreleaser/goreleaser:v2.20.0 AS goreleaser
 
 # Go 1.27.3 is the only Go toolchain used for building, testing and linting.
